@@ -1,1 +1,7 @@
-{}
+{
+    "reclamacao" : {
+        "email" : "lucas@gmail.com",
+        "telefone" : "71988747432",
+        "recalmacao" : "Produto veio queimado, rasgado, pisoteado, quebrado e molhado."
+    }
+}
